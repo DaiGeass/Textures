@@ -8,7 +8,10 @@ Paquete combinado de texturas para el servidor (Paper 1.20.6).
 - UltimateFood
 - CombatWeaponryPlus 1.5.7
 - QualityArmory (arriba)
-- Pendiente: texturas propias (Arsenal, Sabor, Ciudad, etc.)
+- Texturas propias del servidor (namespace `servidor`, números desde 6000001): Arsenal, Sabor, Oficios, Bajomundo, Ciudad, Mascotas, Psique, Casino y los addons sin paquete público (Cultivation, CompressionCraft, FoxyMachines, Netheopoiesis, DynaTech, Networks, etc.). Generadas con `herramientas/sprites/`.
+
+- Arcos y ballestas propios con animación de tensado (y virote/cohete cargado en ballestas).
+- Capa `servidor_1_21_4` para clientes 1.21.4 o más nuevos (ViaVersion): mismas texturas con el formato nuevo `items/`.
 
 ## Uso en el servidor
 1. `item-models.yml` va en `plugins/Slimefun/item-models.yml` (reemplaza el de 0s).
@@ -16,7 +19,7 @@ Paquete combinado de texturas para el servidor (Paper 1.20.6).
    ```yaml
    paquete-unico:
      url: "https://raw.githubusercontent.com/DaiGeass/Textures/main/Texturas.zip"
-     sha1: "aa730e2c87daba289bc193184b98af375585103a"
+     sha1: "2021a208d34395ea1b65d2cdea49383993dd51c2"
    ```
 3. Reiniciar el servidor.
 
@@ -25,3 +28,4 @@ Cada vez que cambie `Texturas.zip` cambia su sha1: hay que actualizarlo en la co
 ## Reconstruir
 `python3 herramientas/merge.py Texturas.zip slimefun.zip ultimatefood.zip cwp.zip qualityarmory.zip`
 (el primero queda abajo, el último arriba; los modelos de objeto se fusionan).
+Después: `python3 herramientas/overlay_1214.py Texturas.zip slimefun.zip` para la capa de clientes nuevos.
