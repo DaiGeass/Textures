@@ -19,7 +19,7 @@ Paquete combinado de texturas para el servidor (Paper 1.20.6).
    ```yaml
    paquete-unico:
      url: "https://raw.githubusercontent.com/DaiGeass/Textures/main/Texturas.zip"
-     sha1: "2021a208d34395ea1b65d2cdea49383993dd51c2"
+     sha1: "36e48195e34a575acb2f78eea97b57241af440b5"
    ```
 3. Reiniciar el servidor.
 
