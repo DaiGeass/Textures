@@ -3,6 +3,7 @@
 Paquete combinado de texturas para el servidor (Paper 1.20.6).
 
 ## Contenido actual
+- BetterModel y MythicMobs. Incluye los 165 modelos de BetterModel renovados. Mascotas utiliza 20 de ellos, siete compartidos con MythicMobs. Conserva la asignación de las 1559 piezas al reconstruir el paquete.
 - Slimefun + addons (Slimefun-Resourcepack de xMikux, v1.9.0; créditos en pack.mcmeta)
 - To Infinity de Racingsky (solo objetos de Slimefun que xMikux no cubre)
 - UltimateFood
@@ -21,7 +22,7 @@ Paquete combinado de texturas para el servidor (Paper 1.20.6).
    ```yaml
    paquete-unico:
      url: "https://raw.githubusercontent.com/DaiGeass/Textures/main/Texturas.zip"
-     sha1: "16eee604bea75b46e962a52af5e1df12d85fdce5"
+     sha1: "0f538d0cecff4fcd15684f3af0547a4f8796ed8b"
    ```
 3. Reiniciar el servidor.
 
